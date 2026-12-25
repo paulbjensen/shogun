@@ -13,7 +13,7 @@
     "mocha": "latest",
     "mongoose": "^9.13.4",
     "selenium-launcher": "latest",
-    "socketstream": "0.3.x",
+    "socketstream": "0.5.x",
     "soda": "latest",
     "ss-coffee": "0.1.x",
     "ss-hogan": "0.1.x",
